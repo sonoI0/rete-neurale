@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("rete neurale")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3e3b6580ac2d5c4e75ba82d596be742ac22bb306")]
 [assembly: System.Reflection.AssemblyProductAttribute("rete neurale")]
 [assembly: System.Reflection.AssemblyTitleAttribute("rete neurale")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,14 @@
+C:\Users\mattia.cicognani\source\repos\Percettrone\bin\Debug\net8.0\Percettrone.exe
+C:\Users\mattia.cicognani\source\repos\Percettrone\bin\Debug\net8.0\Percettrone.deps.json
+C:\Users\mattia.cicognani\source\repos\Percettrone\bin\Debug\net8.0\Percettrone.runtimeconfig.json
+C:\Users\mattia.cicognani\source\repos\Percettrone\bin\Debug\net8.0\Percettrone.dll
+C:\Users\mattia.cicognani\source\repos\Percettrone\bin\Debug\net8.0\Percettrone.pdb
+C:\Users\mattia.cicognani\source\repos\Percettrone\obj\Debug\net8.0\Percettrone.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mattia.cicognani\source\repos\Percettrone\obj\Debug\net8.0\Percettrone.AssemblyInfoInputs.cache
+C:\Users\mattia.cicognani\source\repos\Percettrone\obj\Debug\net8.0\Percettrone.AssemblyInfo.cs
+C:\Users\mattia.cicognani\source\repos\Percettrone\obj\Debug\net8.0\Percettrone.csproj.CoreCompileInputs.cache
+C:\Users\mattia.cicognani\source\repos\Percettrone\obj\Debug\net8.0\Percettrone.dll
+C:\Users\mattia.cicognani\source\repos\Percettrone\obj\Debug\net8.0\refint\Percettrone.dll
+C:\Users\mattia.cicognani\source\repos\Percettrone\obj\Debug\net8.0\Percettrone.pdb
+C:\Users\mattia.cicognani\source\repos\Percettrone\obj\Debug\net8.0\Percettrone.genruntimeconfig.cache
+C:\Users\mattia.cicognani\source\repos\Percettrone\obj\Debug\net8.0\ref\Percettrone.dll

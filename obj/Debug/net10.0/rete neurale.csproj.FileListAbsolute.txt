@@ -1,0 +1,5 @@
+C:\Users\mattia.cicognani\Desktop\rete-neurale\obj\Debug\net10.0\rete neurale.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mattia.cicognani\Desktop\rete-neurale\obj\Debug\net10.0\rete neurale.AssemblyInfoInputs.cache
+C:\Users\mattia.cicognani\Desktop\rete-neurale\obj\Debug\net10.0\rete neurale.AssemblyInfo.cs
+C:\Users\mattia.cicognani\Desktop\rete-neurale\obj\Debug\net10.0\rete neurale.csproj.CoreCompileInputs.cache
+C:\Users\mattia.cicognani\Desktop\rete-neurale\obj\Debug\net10.0\rete neurale.sourcelink.json
